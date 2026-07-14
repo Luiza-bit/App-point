@@ -1,6 +1,6 @@
 -- ============================================================
 -- FLUXUS PDV - Correção profissional do crediário por quantidade
--- Base ANAX: https://anaxolmolhexorfokofk.supabase.co
+-- Base ANAX: https://dldlwzczukfxcujekztq.supabase.co
 -- Objetivo:
 --   1) garantir paid_quantity nos itens;
 --   2) impedir quantidade paga maior que quantidade vendida;

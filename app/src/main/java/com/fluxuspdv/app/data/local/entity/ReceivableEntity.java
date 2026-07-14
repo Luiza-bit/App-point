@@ -40,6 +40,9 @@ public class ReceivableEntity {
     @ColumnInfo(name = "created_at_ms")
     public long createdAtMs = 0;
 
+    @ColumnInfo(name = "updated_at_ms")
+    public long updatedAtMs = 0;
+
     @ColumnInfo(name = "synced")
     public boolean synced = false;
 }

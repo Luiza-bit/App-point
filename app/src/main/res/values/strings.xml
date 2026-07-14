@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Fluxus PDV</string>
+    <string name="app_name">Point Mais</string>
 
     <!-- Navegação -->
     <string name="nav_home">Início</string>
@@ -184,6 +184,7 @@
     <string name="password_confirm_wrong">Senha incorreta.</string>
 
     <!-- Termos -->
-    <string name="terms_title">Termos de uso</string>
-    <string name="terms_accept">Li e aceito os termos</string>
+    <string name="terms_title">Termos de Uso e Política de Privacidade</string>
+    <string name="terms_accept">Li e aceito os Termos de Uso</string>
+    <string name="terms_content">1. ACEITAÇÃO DOS TERMOS\nAo acessar e utilizar o aplicativo Point Mais PDV ("Aplicativo"), você concorda em cumprir e ficar vinculado a estes Termos de Uso. Se não concordar, não utilize o App.\n\n2. USO DO APLICATIVO\nO Aplicativo é fornecido para gestão de vendas e operações de frente de caixa. Você é o único responsável por todas as atividades que ocorrem sob sua conta e deve manter a confidencialidade de sua senha.\n\n3. DADOS E PRIVACIDADE\nColetamos e processamos dados com o único propósito de fornecer as funcionalidades do sistema. Nos comprometemos a adotar as melhores práticas de segurança para proteger suas informações de acordo com a Lei Geral de Proteção de Dados (LGPD - Lei nº 13.709/2018).\n\n4. OBRIGAÇÕES FISCAIS\nO Point Mais PDV atua exclusivamente como uma ferramenta de gestão gerencial. O Aplicativo não substitui um emissor fiscal obrigatório. A conformidade fiscal é de inteira responsabilidade do usuário (lojista).\n\n5. LIMITAÇÃO DE RESPONSABILIDADE\nNão garantimos que o serviço será ininterrupto ou livre de erros. Em nenhuma circunstância seremos responsáveis por lucros cessantes, perda de dados ou danos indiretos decorrentes do uso do Aplicativo.</string>
 </resources>

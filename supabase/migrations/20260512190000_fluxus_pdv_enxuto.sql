@@ -1,6 +1,6 @@
 -- ============================================================
 -- FLUXUS PDV - Supabase enxuto para plano grátis (500 MB)
--- Projeto: https://anaxolmolhexorfokofk.supabase.co
+-- Projeto: https://dldlwzczukfxcujekztq.supabase.co
 -- Uso: Supabase > SQL Editor > New Query > Run
 -- ============================================================
 

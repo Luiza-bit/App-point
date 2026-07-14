@@ -9,6 +9,7 @@ import androidx.room.RoomDatabase;
 import com.fluxuspdv.app.data.local.dao.CustomerDao;
 import com.fluxuspdv.app.data.local.dao.OperatorDao;
 import com.fluxuspdv.app.data.local.dao.ProductDao;
+import com.fluxuspdv.app.data.local.dao.ReceivableDao;
 import com.fluxuspdv.app.data.local.dao.SaleDao;
 import com.fluxuspdv.app.data.local.dao.SaleItemDao;
 import com.fluxuspdv.app.data.local.entity.CategoryEntity;
@@ -31,7 +32,7 @@ import com.fluxuspdv.app.data.local.entity.SaleItemEntity;
         ReceivableEntity.class,
         OperatorEntity.class
     },
-    version = 1,
+    version = 2,
     exportSchema = true
 )
 public abstract class AppDatabase extends RoomDatabase {
@@ -44,6 +45,7 @@ public abstract class AppDatabase extends RoomDatabase {
     public abstract SaleItemDao saleItemDao();
     public abstract CustomerDao customerDao();
     public abstract OperatorDao operatorDao();
+    public abstract ReceivableDao receivableDao();
 
     public static AppDatabase getInstance(Context context) {
         if (instance == null) {

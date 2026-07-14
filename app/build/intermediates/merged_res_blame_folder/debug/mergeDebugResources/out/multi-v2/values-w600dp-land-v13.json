@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.fluxuspdv.app-mergeDebugResources-41:/values-w600dp-land-v13/values-w600dp-land-v13.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Luiza Rosa\\.gradle\\caches\\9.5.0\\transforms\\fd4b6fd69fb4d641da31ff20b7833329\\transformed\\material-1.12.0\\res\\values-w600dp-land-v13\\values-w600dp-land-v13.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "54",
+                        "endOffsets": "105"
+                    }
+                }
+            ]
+        }
+    ]
+}

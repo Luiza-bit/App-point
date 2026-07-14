@@ -3,7 +3,7 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@drawable/bg_gradient_dark"
+    android:background="@color/dark_bg"
     android:fillViewport="true">
 
     <LinearLayout
@@ -11,42 +11,44 @@
         android:layout_height="wrap_content"
         android:gravity="center_horizontal"
         android:orientation="vertical"
-        android:padding="@dimen/spacing_lg">
+        android:padding="24dp">
+
+        <ImageView
+            android:layout_width="200dp"
+            android:layout_height="80dp"
+            android:layout_marginTop="24dp"
+            android:src="@drawable/ic_logo_pointmais"
+            android:contentDescription="Logo PointMais" />
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginTop="@dimen/spacing_xl"
-            android:text="@string/signup_title"
-            android:textColor="@color/accent_cyan"
-            android:textSize="@dimen/text_xxl"
+            android:layout_marginTop="24dp"
+            android:text="Crie sua conta"
+            android:textColor="@color/point_navy"
+            android:textSize="22sp"
             android:fontFamily="sans-serif-medium" />
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="@dimen/spacing_sm"
-            android:text="@string/signup_subtitle"
-            android:textColor="@color/text_secondary"
-            android:textSize="@dimen/text_md" />
 
         <androidx.cardview.widget.CardView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="@dimen/spacing_lg"
-            style="@style/FluxusCard">
+            android:layout_marginTop="24dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="0dp"
+            app:cardBackgroundColor="@color/dark_surface">
 
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:orientation="vertical"
-                android:padding="@dimen/spacing_md">
+                android:padding="20dp">
 
                 <com.google.android.material.textfield.TextInputLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    style="@style/FluxusTextInput"
-                    android:hint="@string/signup_field_name">
+                    android:hint="Nome Completo"
+                    app:boxBackgroundColor="@color/dark_bg"
+                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
                     <com.google.android.material.textfield.TextInputEditText
                         android:id="@+id/editFullName"
                         android:layout_width="match_parent"
@@ -58,9 +60,10 @@
                 <com.google.android.material.textfield.TextInputLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="@dimen/spacing_md"
-                    style="@style/FluxusTextInput"
-                    android:hint="@string/signup_field_login">
+                    android:layout_marginTop="12dp"
+                    android:hint="Nome de Usuário (Login)"
+                    app:boxBackgroundColor="@color/dark_bg"
+                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
                     <com.google.android.material.textfield.TextInputEditText
                         android:id="@+id/editLoginName"
                         android:layout_width="match_parent"
@@ -72,9 +75,10 @@
                 <com.google.android.material.textfield.TextInputLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="@dimen/spacing_md"
-                    style="@style/FluxusTextInput"
-                    android:hint="@string/signup_field_email">
+                    android:layout_marginTop="12dp"
+                    android:hint="E-mail principal"
+                    app:boxBackgroundColor="@color/dark_bg"
+                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
                     <com.google.android.material.textfield.TextInputEditText
                         android:id="@+id/editEmail"
                         android:layout_width="match_parent"
@@ -86,9 +90,10 @@
                 <com.google.android.material.textfield.TextInputLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="@dimen/spacing_md"
-                    style="@style/FluxusTextInput"
-                    android:hint="@string/signup_field_recovery_email">
+                    android:layout_marginTop="12dp"
+                    android:hint="E-mail de recuperação"
+                    app:boxBackgroundColor="@color/dark_bg"
+                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
                     <com.google.android.material.textfield.TextInputEditText
                         android:id="@+id/editRecoveryEmail"
                         android:layout_width="match_parent"
@@ -100,10 +105,11 @@
                 <com.google.android.material.textfield.TextInputLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="@dimen/spacing_md"
-                    style="@style/FluxusTextInput"
-                    android:hint="@string/signup_field_password"
-                    app:endIconMode="password_toggle">
+                    android:layout_marginTop="12dp"
+                    android:hint="Senha"
+                    app:endIconMode="password_toggle"
+                    app:boxBackgroundColor="@color/dark_bg"
+                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
                     <com.google.android.material.textfield.TextInputEditText
                         android:id="@+id/editPassword"
                         android:layout_width="match_parent"
@@ -115,10 +121,11 @@
                 <com.google.android.material.textfield.TextInputLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="@dimen/spacing_md"
-                    style="@style/FluxusTextInput"
-                    android:hint="@string/signup_field_confirm_password"
-                    app:endIconMode="password_toggle">
+                    android:layout_marginTop="12dp"
+                    android:hint="Confirmar Senha"
+                    app:endIconMode="password_toggle"
+                    app:boxBackgroundColor="@color/dark_bg"
+                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
                     <com.google.android.material.textfield.TextInputEditText
                         android:id="@+id/editConfirmPassword"
                         android:layout_width="match_parent"
@@ -127,30 +134,59 @@
                         android:textColor="@color/text_primary" />
                 </com.google.android.material.textfield.TextInputLayout>
 
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+                    
+                    <CheckBox
+                        android:id="@+id/checkTerms"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:buttonTint="@color/point_navy" />
+                    
+                    <TextView
+                        android:id="@+id/textTermsLink"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Aceito os Termos de Uso"
+                        android:textColor="@color/status_info"
+                        android:textSize="14sp"
+                        android:padding="4dp"
+                        android:layout_marginStart="4dp" />
+                </LinearLayout>
+
                 <TextView
                     android:id="@+id/textError"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="@dimen/spacing_sm"
+                    android:layout_marginTop="8dp"
                     android:textColor="@color/status_error"
-                    android:textSize="@dimen/text_sm"
+                    android:textSize="14sp"
                     android:visibility="gone" />
 
                 <Button
                     android:id="@+id/btnSignUp"
                     android:layout_width="match_parent"
-                    android:layout_height="@dimen/button_height"
-                    android:layout_marginTop="@dimen/spacing_lg"
-                    style="@style/FluxusButton"
-                    android:text="@string/signup_button" />
+                    android:layout_height="56dp"
+                    android:layout_marginTop="20dp"
+                    android:text="Criar Conta"
+                    android:textAllCaps="false"
+                    android:backgroundTint="@color/point_navy"
+                    android:textColor="@color/text_on_accent"
+                    app:cornerRadius="12dp"
+                    android:textSize="16sp"
+                    android:fontFamily="sans-serif-medium" />
 
                 <ProgressBar
                     android:id="@+id/progressSignUp"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_gravity="center"
-                    android:layout_marginTop="@dimen/spacing_md"
-                    android:indeterminateTint="@color/accent_cyan"
+                    android:layout_marginTop="16dp"
+                    android:indeterminateTint="@color/point_green"
                     android:visibility="gone" />
 
             </LinearLayout>
@@ -160,12 +196,13 @@
             android:id="@+id/textHasAccount"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginTop="@dimen/spacing_lg"
-            android:layout_marginBottom="@dimen/spacing_xl"
-            android:padding="@dimen/spacing_sm"
-            android:text="@string/signup_has_account"
-            android:textColor="@color/accent_cyan_light"
-            android:textSize="@dimen/text_md" />
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="32dp"
+            android:padding="12dp"
+            android:text="Já tem uma conta? Faça login"
+            android:textColor="@color/point_green"
+            android:textSize="15sp"
+            android:fontFamily="sans-serif-medium" />
 
     </LinearLayout>
 </ScrollView>

@@ -1,0 +1,114 @@
+[
+    {
+        "merged": "com.fluxuspdv.app-debug-43:/layout_fragment_history.xml.flat",
+        "source": "com.fluxuspdv.app-main-45:/layout/fragment_history.xml"
+    },
+    {
+        "merged": "com.fluxuspdv.app-debug-43:/layout_item_sale_history.xml.flat",
+        "source": "com.fluxuspdv.app-main-45:/layout/item_sale_history.xml"
+    },
+    {
+        "merged": "com.fluxuspdv.app-debug-43:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.fluxuspdv.app-main-45:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.fluxuspdv.app-debug-43:/drawable_bg_card_dark.xml.flat",
+        "source": "com.fluxuspdv.app-main-45:/drawable/bg_card_dark.xml"
+    },
+    {
+        "merged": "com.fluxuspdv.app-debug-43:/layout_activity_signup.xml.flat",
+        "source": "com.fluxuspdv.app-main-45:/layout/activity_signup.xml"
+    },
+    {
+        "merged": "com.fluxuspdv.app-debug-43:/layout_activity_main.xml.flat",
+        "source": "com.fluxuspdv.app-main-45:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.fluxuspdv.app-debug-43:/layout_activity_login.xml.flat",
+        "source": "com.fluxuspdv.app-main-45:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.fluxuspdv.app-debug-43:/drawable_ic_logo_pointmais.xml.flat",
+        "source": "com.fluxuspdv.app-main-45:/drawable/ic_logo_pointmais.xml"
+    },
+    {
+        "merged": "com.fluxuspdv.app-debug-43:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.fluxuspdv.app-main-45:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.fluxuspdv.app-debug-43:/drawable_bg_button_primary.xml.flat",
+        "source": "com.fluxuspdv.app-main-45:/drawable/bg_button_primary.xml"
+    },
+    {
+        "merged": "com.fluxuspdv.app-debug-43:/mipmap-xxxhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.fluxuspdv.app-main-45:/mipmap-xxxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.fluxuspdv.app-debug-43:/drawable_bg_fab_gradient.xml.flat",
+        "source": "com.fluxuspdv.app-main-45:/drawable/bg_fab_gradient.xml"
+    },
+    {
+        "merged": "com.fluxuspdv.app-debug-43:/layout_fragment_settings.xml.flat",
+        "source": "com.fluxuspdv.app-main-45:/layout/fragment_settings.xml"
+    },
+    {
+        "merged": "com.fluxuspdv.app-debug-43:/layout_fragment_sale.xml.flat",
+        "source": "com.fluxuspdv.app-main-45:/layout/fragment_sale.xml"
+    },
+    {
+        "merged": "com.fluxuspdv.app-debug-43:/drawable_bg_button_outline.xml.flat",
+        "source": "com.fluxuspdv.app-main-45:/drawable/bg_button_outline.xml"
+    },
+    {
+        "merged": "com.fluxuspdv.app-debug-43:/layout_fragment_reports.xml.flat",
+        "source": "com.fluxuspdv.app-main-45:/layout/fragment_reports.xml"
+    },
+    {
+        "merged": "com.fluxuspdv.app-debug-43:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.fluxuspdv.app-main-45:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.fluxuspdv.app-debug-43:/color_nav_selector.xml.flat",
+        "source": "com.fluxuspdv.app-main-45:/color/nav_selector.xml"
+    },
+    {
+        "merged": "com.fluxuspdv.app-debug-43:/drawable_logo_login.png.flat",
+        "source": "com.fluxuspdv.app-main-45:/drawable/logo_login.png"
+    },
+    {
+        "merged": "com.fluxuspdv.app-debug-43:/layout_item_cart.xml.flat",
+        "source": "com.fluxuspdv.app-main-45:/layout/item_cart.xml"
+    },
+    {
+        "merged": "com.fluxuspdv.app-debug-43:/color_input_stroke_selector.xml.flat",
+        "source": "com.fluxuspdv.app-main-45:/color/input_stroke_selector.xml"
+    },
+    {
+        "merged": "com.fluxuspdv.app-debug-43:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.fluxuspdv.app-main-45:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.fluxuspdv.app-debug-43:/layout_item_product_grid.xml.flat",
+        "source": "com.fluxuspdv.app-main-45:/layout/item_product_grid.xml"
+    },
+    {
+        "merged": "com.fluxuspdv.app-debug-43:/drawable_bg_gradient_dark.xml.flat",
+        "source": "com.fluxuspdv.app-main-45:/drawable/bg_gradient_dark.xml"
+    },
+    {
+        "merged": "com.fluxuspdv.app-debug-43:/drawable_bg_bottom_sheet.xml.flat",
+        "source": "com.fluxuspdv.app-main-45:/drawable/bg_bottom_sheet.xml"
+    },
+    {
+        "merged": "com.fluxuspdv.app-debug-43:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.fluxuspdv.app-main-45:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.fluxuspdv.app-debug-43:/layout_fragment_home.xml.flat",
+        "source": "com.fluxuspdv.app-main-45:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.fluxuspdv.app-debug-43:/drawable_bg_input_field.xml.flat",
+        "source": "com.fluxuspdv.app-main-45:/drawable/bg_input_field.xml"
+    }
+]

@@ -1,6 +1,6 @@
 -- ============================================================
 -- FLUXUS PDV - Supabase enxuto para plano grátis (500 MB)
--- Projeto: https://anaxolmolhexorfokofk.supabase.co
+-- Projeto: https://dldlwzczukfxcujekztq.supabase.co
 -- Uso: Supabase > SQL Editor > New Query > Run
 -- ============================================================
 
@@ -398,7 +398,7 @@ group by st.owner_email, st.sale_day;
 grant select on public.pdv_sales_report_daily to authenticated;
 -- ============================================================
 -- FLUXUS PDV - Correção profissional do crediário por quantidade
--- Base ANAX: https://anaxolmolhexorfokofk.supabase.co
+-- Base ANAX: https://dldlwzczukfxcujekztq.supabase.co
 -- Objetivo:
 --   1) garantir paid_quantity nos itens;
 --   2) impedir quantidade paga maior que quantidade vendida;

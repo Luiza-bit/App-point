@@ -1,39 +1,85 @@
 <?xml version="1.0" encoding="utf-8"?>
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="200dp"
-    android:height="80dp"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="280dp"
+    android:height="100dp"
     android:viewportWidth="500"
-    android:viewportHeight="200">
+    android:viewportHeight="180">
 
-    <!-- Este é um placeholder que representa a identidade visual PointMais -->
-    <!-- Espiga de milho (Amarelo) -->
+    <!-- Fundo do ícone (Círculo sutil) -->
     <path
-        android:fillColor="#FFC107"
-        android:pathData="M100,60 Q120,40 140,60 Q150,80 140,120 Q120,150 100,120 Q90,80 100,60" />
+        android:pathData="M90,90m-80,0a80,80 0,1 1,160 0a80,80 0,1 1,-160 0"
+        android:fillColor="#F0F4F8"/>
 
-    <!-- Folhas (Verde) -->
+    <!-- Espiga de Milho -->
+    <path
+        android:pathData="M90,40 Q110,20 130,40 Q145,70 130,120 Q110,150 90,120 Q75,70 90,40">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="90"
+                android:startY="40"
+                android:endX="90"
+                android:endY="150"
+                android:type="linear">
+                <item android:offset="0" android:color="#FFD54F"/> <!-- Amarelo claro -->
+                <item android:offset="1" android:color="#FFC107"/> <!-- Amarelo principal -->
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Folhas da Espiga -->
+    <path
+        android:pathData="M75,80 Q50,110 80,150 L95,125 Q70,90 75,80"
+        android:fillColor="#43A047"/>
+    <path
+        android:pathData="M145,80 Q170,110 140,150 L125,125 Q150,90 145,80"
+        android:fillColor="#4CAF50"/>
+
+    <!-- Seta de Crescimento -->
+    <path
+        android:pathData="M70,135 L120,85 L145,100 L155,55 L110,65 L130,80 L80,130 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="70"
+                android:startY="135"
+                android:endX="155"
+                android:endY="55"
+                android:type="linear">
+                <item android:offset="0" android:color="#FF9800"/>
+                <item android:offset="1" android:color="#FFB74D"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Texto POINT (Navy Blue - Cor Sólida para Contraste) -->
+    <path
+        android:fillColor="#0D2C43"
+        android:pathData="M210,70 L240,70 Q255,70 255,85 Q255,100 240,100 L225,100 L225,130 L210,130 Z M225,85 L225,90 L240,90 Q245,90 245,85 Q245,80 240,80 L225,80 Z" />
+    <path
+        android:fillColor="#0D2C43"
+        android:pathData="M270,100 Q270,70 300,70 Q330,70 330,100 Q330,130 300,130 Q270,130 270,100 M285,100 Q285,118 300,118 Q315,118 315,100 Q315,82 300,82 Q285,82 285,100" />
+    <path
+        android:fillColor="#0D2C43"
+        android:pathData="M345,70 L360,70 L360,130 L345,130 Z" />
+    <path
+        android:fillColor="#0D2C43"
+        android:pathData="M375,70 L390,70 L415,110 L415,70 L430,70 L430,130 L415,130 L390,90 L390,130 L375,130 Z" />
+    <path
+        android:fillColor="#0D2C43"
+        android:pathData="M445,70 L490,70 L490,85 L475,85 L475,130 L460,130 L460,85 L445,85 Z" />
+
+    <!-- Texto MAIS (Verde Vibrante) -->
     <path
         android:fillColor="#4CAF50"
-        android:pathData="M90,80 Q70,100 90,140 L100,120 Q80,90 90,80" />
+        android:pathData="M210,145 L225,145 L235,165 L245,145 L260,145 L260,175 L250,175 L250,155 L235,175 L220,155 L220,175 L210,175 Z" />
     <path
         android:fillColor="#4CAF50"
-        android:pathData="M150,80 Q170,100 150,140 L140,120 Q160,90 150,80" />
-
-    <!-- Seta de crescimento (Laranja/Amarelo escuro) -->
+        android:pathData="M275,145 L300,145 L305,175 L290,175 L288,168 L277,168 L275,175 Z M286,160 L281,160 L283,152 Z" />
     <path
-        android:fillColor="#FF9800"
-        android:pathData="M110,130 L160,80 L180,90 L185,60 L155,65 L165,75 L115,125 Z" />
-
-    <!-- Texto POINT (Azul Marinho) -->
-    <!-- Representação simplificada de formas para o logo -->
-    <group android:translateX="200" android:translateY="80">
-        <path android:fillColor="#0D2C43" android:pathData="M0,0 L40,0 L40,60 L0,60 Z M10,10 L30,10 L30,50 L10,50 Z" /> <!-- O simplificado -->
-        <path android:fillColor="#0D2C43" android:pathData="M50,0 L100,0 L100,10 L80,10 L80,60 L70,60 L70,10 L50,10 Z" /> <!-- T simplificado -->
-    </group>
-
-    <!-- Texto MAIS (Verde) -->
-    <group android:translateX="350" android:translateY="80">
-        <path android:fillColor="#4CAF50" android:pathData="M0,0 L20,0 L30,30 L40,0 L60,0 L60,60 L50,60 L50,20 L30,60 L10,20 L10,60 L0,60 Z" /> <!-- M -->
-    </group>
+        android:fillColor="#4CAF50"
+        android:pathData="M320,145 L335,145 L335,175 L320,175 Z" />
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M350,170 Q350,175 365,175 Q380,175 380,170 Q380,165 365,162 Q350,158 350,153 Q350,145 365,145 Q380,145 380,153 L365,153 Q365,150 360,150 Q355,150 355,153 Q355,156 370,158 Q385,162 385,170 Q385,178 365,178 Q345,178 345,170 Z" />
 
 </vector>
