@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/dark_bg"
+    android:orientation="vertical">
+
+    <!-- Busca de produto -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/dark_surface"
+        android:padding="@dimen/spacing_md"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <EditText
+            android:id="@+id/editSearchProduct"
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_input_field"
+            android:hint="@string/sale_search_product"
+            android:textColorHint="@color/text_hint"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/text_md"
+            android:paddingHorizontal="@dimen/spacing_md"
+            android:inputType="text"
+            android:singleLine="true"
+            android:drawableStart="@android:drawable/ic_menu_search"
+            android:drawablePadding="@dimen/spacing_sm" />
+    </LinearLayout>
+
+    <!-- Grid de produtos -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerProducts"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="@dimen/spacing_sm"
+        android:clipToPadding="false" />
+
+    <!-- Painel do carrinho -->
+    <LinearLayout
+        android:id="@+id/panelCart"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_bottom_sheet"
+        android:orientation="vertical"
+        android:padding="@dimen/spacing_md"
+        android:elevation="8dp">
+
+        <!-- Resumo carrinho -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/sale_cart"
+                android:textColor="@color/text_primary"
+                android:textSize="@dimen/text_lg"
+                android:fontFamily="sans-serif-medium" />
+            <TextView
+                android:id="@+id/textCartCount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0 itens"
+                android:textColor="@color/text_secondary"
+                android:textSize="@dimen/text_sm" />
+        </LinearLayout>
+
+        <!-- Lista de itens do carrinho (scrollável) -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerCart"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:maxHeight="200dp"
+            android:layout_marginTop="@dimen/spacing_sm" />
+
+        <!-- Totais -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/dark_divider"
+            android:layout_marginVertical="@dimen/spacing_sm" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/sale_total"
+                android:textColor="@color/text_primary"
+                android:textSize="@dimen/text_lg"
+                android:fontFamily="sans-serif-medium" />
+            <TextView
+                android:id="@+id/textCartTotal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="R$ 0,00"
+                android:textColor="@color/accent_green"
+                android:textSize="@dimen/text_xl"
+                android:fontFamily="sans-serif-medium" />
+        </LinearLayout>
+
+        <!-- Botão finalizar -->
+        <Button
+            android:id="@+id/btnFinishSale"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/button_height"
+            android:layout_marginTop="@dimen/spacing_md"
+            style="@style/FluxusButton"
+            android:text="@string/sale_finish"
+            android:enabled="false" />
+
+    </LinearLayout>
+</LinearLayout>
