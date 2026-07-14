@@ -1,0 +1,18 @@
+# Fluxus PDV - Edge Functions.
+# send-recovery-code, verify-recovery-code e reset-admin-password rodam antes do login,
+# então precisam de verify_jwt=false. A segurança fica no código, usando código de uso único.
+
+[functions.send-recovery-code]
+verify_jwt = false
+
+[functions.verify-recovery-code]
+verify_jwt = false
+
+[functions.reset-admin-password]
+verify_jwt = false
+
+[functions.send-sale-cancelled-alert]
+verify_jwt = false
+
+[functions.send-sale-alert]
+verify_jwt = false

@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fluxus PDV</string>
+
+    <!-- Navegação -->
+    <string name="nav_home">Início</string>
+    <string name="nav_sale">Vender</string>
+    <string name="nav_history">Histórico</string>
+    <string name="nav_reports">Relatórios</string>
+    <string name="nav_settings">Config</string>
+
+    <!-- Login -->
+    <string name="login_title">Entrar</string>
+    <string name="login_subtitle">Acesse sua conta para continuar</string>
+    <string name="login_field_user">Login ou e-mail</string>
+    <string name="login_field_password">Senha</string>
+    <string name="login_button">Entrar</string>
+    <string name="login_signup">Criar nova conta</string>
+    <string name="login_forgot">Esqueci minha senha</string>
+    <string name="login_error_empty">Preencha todos os campos.</string>
+    <string name="login_error_credentials">Login ou senha incorretos.</string>
+    <string name="login_loading">Entrando…</string>
+
+    <!-- Cadastro -->
+    <string name="signup_title">Criar conta</string>
+    <string name="signup_subtitle">Crie sua conta para começar a usar</string>
+    <string name="signup_field_name">Nome completo</string>
+    <string name="signup_field_login">Apelido / login</string>
+    <string name="signup_field_email">E-mail</string>
+    <string name="signup_field_recovery_email">E-mail de recuperação</string>
+    <string name="signup_field_password">Senha</string>
+    <string name="signup_field_confirm_password">Confirmar senha</string>
+    <string name="signup_button">Cadastrar</string>
+    <string name="signup_has_account">Já tenho conta</string>
+    <string name="signup_error_empty">Preencha todos os campos.</string>
+    <string name="signup_error_passwords">As senhas não coincidem.</string>
+    <string name="signup_error_short_password">Mínimo 4 caracteres.</string>
+    <string name="signup_success">Conta criada com sucesso!</string>
+    <string name="signup_loading">Criando conta…</string>
+
+    <!-- Recuperação -->
+    <string name="recovery_title">Recuperar senha</string>
+    <string name="recovery_subtitle">Informe o e-mail cadastrado</string>
+    <string name="recovery_field_email">E-mail</string>
+    <string name="recovery_field_code">Código de 6 dígitos</string>
+    <string name="recovery_field_new_password">Nova senha</string>
+    <string name="recovery_send_code">Enviar código</string>
+    <string name="recovery_verify">Verificar código</string>
+    <string name="recovery_reset">Redefinir senha</string>
+    <string name="recovery_back">Voltar para login</string>
+
+    <!-- Home -->
+    <string name="home_greeting">Olá, %1$s</string>
+    <string name="home_sales_today">Vendas hoje</string>
+    <string name="home_revenue_today">Faturamento hoje</string>
+    <string name="home_items_sold">Itens vendidos</string>
+    <string name="home_quick_actions">Ações rápidas</string>
+    <string name="home_new_sale">Nova venda</string>
+    <string name="home_products">Produtos</string>
+    <string name="home_customers">Clientes</string>
+    <string name="home_receivables">Crediário</string>
+
+    <!-- Venda / PDV -->
+    <string name="sale_title">Nova Venda</string>
+    <string name="sale_search_product">Buscar produto…</string>
+    <string name="sale_cart">Carrinho</string>
+    <string name="sale_cart_empty">Nenhum item no carrinho</string>
+    <string name="sale_subtotal">Subtotal</string>
+    <string name="sale_discount">Desconto</string>
+    <string name="sale_total">Total</string>
+    <string name="sale_finish">Finalizar venda</string>
+    <string name="sale_add_discount">Aplicar desconto</string>
+    <string name="sale_select_customer">Selecionar cliente</string>
+    <string name="sale_select_payment">Forma de pagamento</string>
+    <string name="sale_success">Venda registrada!</string>
+
+    <!-- Formas de pagamento -->
+    <string name="payment_cash">Dinheiro</string>
+    <string name="payment_pix">Pix</string>
+    <string name="payment_debit">Débito</string>
+    <string name="payment_credit">Crédito</string>
+    <string name="payment_crediario">Crediário</string>
+
+    <!-- Histórico -->
+    <string name="history_title">Histórico</string>
+    <string name="history_empty">Nenhuma venda registrada</string>
+    <string name="history_filter_all">Todas</string>
+    <string name="history_filter_today">Hoje</string>
+    <string name="history_filter_week">Semana</string>
+    <string name="history_filter_month">Mês</string>
+    <string name="history_cancel_sale">Cancelar venda</string>
+    <string name="history_receipt">Gerar recibo</string>
+    <string name="history_status_done">Concluída</string>
+    <string name="history_status_cancelled">Cancelada</string>
+    <string name="history_status_pending">Pendente</string>
+
+    <!-- Relatórios -->
+    <string name="reports_title">Relatórios</string>
+    <string name="reports_closing">Fechamento de caixa</string>
+    <string name="reports_total_sold">Total vendido</string>
+    <string name="reports_cash">Dinheiro</string>
+    <string name="reports_pix">Pix</string>
+    <string name="reports_card">Cartão</string>
+    <string name="reports_crediario">Crediário</string>
+    <string name="reports_discounts">Descontos</string>
+    <string name="reports_cancelled">Canceladas</string>
+    <string name="reports_export_csv">Exportar CSV</string>
+    <string name="reports_generate_pdf">Gerar PDF</string>
+
+    <!-- Configurações -->
+    <string name="settings_title">Configurações</string>
+    <string name="settings_account">Conta</string>
+    <string name="settings_operators">Operadores</string>
+    <string name="settings_devices">Dispositivos conectados</string>
+    <string name="settings_notifications">Notificações</string>
+    <string name="settings_notify_sales">Notificar vendas</string>
+    <string name="settings_notify_cancel">Notificar cancelamentos</string>
+    <string name="settings_email_sales">E-mail a cada venda</string>
+    <string name="settings_email_cancel">E-mail em cancelamento</string>
+    <string name="settings_sync">Sincronizar agora</string>
+    <string name="settings_logout">Sair</string>
+    <string name="settings_version">Versão %1$s</string>
+    <string name="settings_about">Sobre o app</string>
+
+    <!-- Produtos -->
+    <string name="products_title">Produtos</string>
+    <string name="products_empty">Nenhum produto cadastrado</string>
+    <string name="products_add">Novo produto</string>
+    <string name="products_field_name">Nome do produto</string>
+    <string name="products_field_price">Preço (R$)</string>
+    <string name="products_field_category">Categoria</string>
+    <string name="products_save">Salvar</string>
+    <string name="products_delete">Excluir produto</string>
+    <string name="products_photo">Foto do produto</string>
+
+    <!-- Clientes -->
+    <string name="customers_title">Clientes</string>
+    <string name="customers_empty">Nenhum cliente cadastrado</string>
+    <string name="customers_add">Novo cliente</string>
+    <string name="customers_field_name">Nome do cliente</string>
+    <string name="customers_field_phone">Telefone</string>
+    <string name="customers_save">Salvar</string>
+
+    <!-- Operadores -->
+    <string name="operators_title">Operadores</string>
+    <string name="operators_empty">Nenhum operador cadastrado</string>
+    <string name="operators_add">Novo operador</string>
+    <string name="operators_field_name">Nome completo</string>
+    <string name="operators_field_username">Nome de usuário</string>
+    <string name="operators_field_password">Senha</string>
+    <string name="operators_field_role">Função</string>
+    <string name="operators_perm_sell">Pode vender</string>
+    <string name="operators_perm_products">Pode gerenciar produtos</string>
+    <string name="operators_perm_payments">Pode receber crediário</string>
+    <string name="operators_perm_reports">Pode ver relatórios</string>
+    <string name="operators_perm_cancel">Pode cancelar vendas</string>
+
+    <!-- Crediário -->
+    <string name="receivables_title">Crediário</string>
+    <string name="receivables_empty">Nenhuma pendência</string>
+    <string name="receivables_open">Em aberto</string>
+    <string name="receivables_paid">Quitado</string>
+    <string name="receivables_pay">Registrar pagamento</string>
+    <string name="receivables_total_open">Total em aberto</string>
+
+    <!-- Geral -->
+    <string name="save">Salvar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="confirm">Confirmar</string>
+    <string name="delete">Excluir</string>
+    <string name="edit">Editar</string>
+    <string name="search">Buscar…</string>
+    <string name="loading">Carregando…</string>
+    <string name="error_generic">Ocorreu um erro. Tente novamente.</string>
+    <string name="error_network">Sem conexão com a internet.</string>
+    <string name="no_data">Nenhum dado encontrado</string>
+    <string name="yes">Sim</string>
+    <string name="no">Não</string>
+    <string name="ok">OK</string>
+
+    <!-- Senha de confirmação -->
+    <string name="password_confirm_title">Confirmar ação</string>
+    <string name="password_confirm_message">Digite sua senha para confirmar:</string>
+    <string name="password_confirm_wrong">Senha incorreta.</string>
+
+    <!-- Termos -->
+    <string name="terms_title">Termos de uso</string>
+    <string name="terms_accept">Li e aceito os termos</string>
+</resources>

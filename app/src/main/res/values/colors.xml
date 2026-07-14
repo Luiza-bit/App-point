@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Fundos -->
+    <color name="dark_bg">#FF0A1628</color>
+    <color name="dark_surface">#FF111D32</color>
+    <color name="dark_card">#FF1A2940</color>
+    <color name="dark_card_elevated">#FF213350</color>
+    <color name="dark_input">#FF162236</color>
+    <color name="dark_divider">#FF243447</color>
+
+    <!-- Acentos -->
+    <color name="accent_cyan">#FF00BCD4</color>
+    <color name="accent_cyan_dark">#FF0097A7</color>
+    <color name="accent_cyan_light">#FF4DD0E1</color>
+    <color name="accent_green">#FF4CAF50</color>
+    <color name="accent_green_dark">#FF388E3C</color>
+    <color name="accent_green_light">#FF81C784</color>
+
+    <!-- Texto -->
+    <color name="text_primary">#FFE8EAF0</color>
+    <color name="text_secondary">#FF8DA0B8</color>
+    <color name="text_hint">#FF546E7A</color>
+    <color name="text_on_accent">#FF000000</color>
+
+    <!-- Status -->
+    <color name="status_error">#FFEF5350</color>
+    <color name="status_warning">#FFFFA726</color>
+    <color name="status_success">#FF4CAF50</color>
+    <color name="status_info">#FF29B6F6</color>
+
+    <!-- Pagamento -->
+    <color name="payment_cash">#FF66BB6A</color>
+    <color name="payment_pix">#FF26C6DA</color>
+    <color name="payment_card">#FFFFB74D</color>
+    <color name="payment_crediario">#FFEF5350</color>
+
+    <!-- Gradiente (usado em Java) -->
+    <color name="gradient_start">#FF00BCD4</color>
+    <color name="gradient_end">#FF4CAF50</color>
+
+    <!-- Navegação -->
+    <color name="nav_selected">#FF00BCD4</color>
+    <color name="nav_unselected">#FF546E7A</color>
+
+    <!-- Ripple -->
+    <color name="ripple_dark">#33FFFFFF</color>
+    <color name="ripple_light">#33000000</color>
+
+    <!-- StatusBar / NavBar -->
+    <color name="status_bar">#FF070F1E</color>
+    <color name="nav_bar">#FF0A1628</color>
+</resources>
